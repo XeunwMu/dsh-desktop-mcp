@@ -5,7 +5,7 @@
 **English** · [中文](#中文说明)
 
 A small, self-contained **Windows desktop-control MCP server** for
-[DeepSeek Harness (DSH)](https://github.com). It lets an agent *see* and *drive*
+**DeepSeek Harness (DSH)**. It lets an agent *see* and *drive*
 the local desktop over the Model Context Protocol (MCP) via **stdio**.
 
 Once connected, the tools show up as `mcp__desktop__*`:
@@ -208,7 +208,7 @@ Unregister-ScheduledTask -TaskName dsh-desktop-mcp -Confirm:$false
 
 ## 中文说明
 
-一个用于 **DeepSeek Harness（DSH）** 及任意 MCP 客户端的 Windows 桌面控制 MCP 服务器：截图、鼠标、键盘、窗口、剪贴板，全部通过 **stdio** 接入。单文件 `server.py`、纯 Python，易于审计。
+一个用于 **DeepSeek Harness（DSH）** 及任意 MCP 客户端的 Windows 桌面控制 MCP 服务器：截图、鼠标、键盘、窗口、剪贴板，全部通过 **stdio** 接入。由 `server.py` + `deskops.py` + `helper.py` 组成，纯 Python，易于审计。
 
 ```powershell
 python -m venv .venv
