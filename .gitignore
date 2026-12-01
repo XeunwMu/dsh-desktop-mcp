@@ -7,10 +7,10 @@ env/
 *.egg-info/
 
 # Local / test artifacts
-*.png
 *.log
 selftest.png
 verify.png
+shot_*.png
 
 # OS
 Thumbs.db

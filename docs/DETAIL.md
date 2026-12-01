@@ -25,4 +25,4 @@ Just ask in plain language: "截个图看看屏幕", "点一下那个按钮", "�
 
 ## Requirements
 
-Python 3.11 with `mcp` (v1), `mss`, `Pillow`, `pyautogui`, `pyperclip`, `pygetwindow`. The bundle points at the project-local virtualenv (`\.venv\Scripts\python.exe`) that already has these installed.
+Python 3.9+ with `mcp` (v1), `mss`, `Pillow`, `pyautogui`, `pyperclip`, `pygetwindow`. The bundle points at the project-local virtualenv (`\.venv\Scripts\python.exe`) that already has these installed. (Tested on Windows 11 with Python 3.12.)
