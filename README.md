@@ -1,5 +1,7 @@
 # dsh-desktop-mcp
 
+![dsh-desktop-mcp — Windows desktop control over MCP](docs/screenshot.svg)
+
 A small, self-contained **Windows desktop-control MCP server** for
 [DeepSeek Harness (DSH)](https://github.com). It lets an agent *see* and *drive*
 the local desktop over the Model Context Protocol (MCP) via **stdio**.
@@ -62,10 +64,28 @@ screenshot to the temp dir, counts windows):
 ## Use with DeepSeek Harness (as a bundle)
 
 This repo can also be installed as a DSH bundle. `package.json` declares a
-`dsh.bundle.patch` and `cordis.patch.yml` registers the MCP client row. Edit
-`cordis.patch.yml` first and replace `<PROJECT_PATH>` with the absolute path of
-this checkout (and `<PYTHON>` with your venv interpreter), then install the
-folder through DSH's plugin manager.
+`dsh.bundle.patch` and `cordis.patch.yml` registers the MCP client row.
+
+> **Important — replace `<PROJECT_PATH>`.** `cordis.patch.yml` ships with a
+> literal placeholder. Before installing, replace **every** `<PROJECT_PATH>`
+> with the absolute path of this checkout on your machine (Windows form uses
+> backslashes). The path must point at the folder that contains `server.py`,
+> and `.venv\Scripts\python.exe` must exist there (see the install step above).
+>
+> Example — if you cloned into `C:\Users\you\Desktop\dsh-desktop-mcp`, the row
+> becomes:
+>
+> ```yaml
+> command: 'C:\Users\you\Desktop\dsh-desktop-mcp\.venv\Scripts\python.exe'
+> args:
+>   - 'C:\Users\you\Desktop\dsh-desktop-mcp\server.py'
+> cwd: 'C:\Users\you\Desktop\dsh-desktop-mcp'
+> ```
+>
+> Then install the folder itself (not a package on npm) through DSH's plugin
+> manager — point it at the checkout directory.
+
+The resulting patch row looks like this (placeholders shown unexpanded):
 
 ```yaml
 - insert:
