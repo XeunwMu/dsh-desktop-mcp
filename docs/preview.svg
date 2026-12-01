@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280">
+  <rect width="720" height="280" fill="#f5f8fc"/>
+  <rect x="40" y="40" width="360" height="200" rx="10" fill="#ffffff" stroke="#c9d8ea" stroke-width="2"/>
+  <rect x="56" y="58" width="328" height="14" rx="7" fill="#dce9f7"/>
+  <rect x="56" y="86" width="240" height="10" rx="5" fill="#e8f0f9"/>
+  <rect x="56" y="104" width="280" height="10" rx="5" fill="#e8f0f9"/>
+  <path d="M250 150l26 15-12 4 10 20-12 6-10-20-10 8z" fill="#2f7fd4"/>
+  <text x="440" y="120" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#1b3a5c">Desktop control</text>
+  <text x="440" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#5b7691">screenshot · mouse · keyboard</text>
+  <text x="440" y="176" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#5b7691">windows · clipboard</text>
+</svg>

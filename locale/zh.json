@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "桌面控制",
+    "description": "让智能体看到并操作本机的 Windows 桌面：截图、移动与点击鼠标、输入文字与按键、列出和切换窗口、读写剪贴板。",
+    "detail": "docs/DETAIL.md"
+  }
+}

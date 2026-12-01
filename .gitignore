@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local / test artifacts
+*.png
+*.log
+selftest.png
+verify.png
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

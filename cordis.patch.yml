@@ -1,0 +1,16 @@
+# DSH bundle patch — registers the desktop MCP client (stdio).
+# Replace <PROJECT_PATH> below with the absolute path of this checkout, e.g.
+#   Windows: C:\Users\you\Desktop\dsh-desktop-mcp
+# The interpreter is the project-local venv created in the README install step.
+- insert:
+    - id: dsh-desktop-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: desktop
+        transport: stdio
+        command: '<PROJECT_PATH>\.venv\Scripts\python.exe'
+        args:
+          - '<PROJECT_PATH>\server.py'
+        cwd: '<PROJECT_PATH>'
+        failOnStartupError: true
+        toolCallTimeoutMs: 120000
