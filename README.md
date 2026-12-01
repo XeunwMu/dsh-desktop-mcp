@@ -2,6 +2,8 @@
 
 ![dsh-desktop-mcp — Windows desktop control over MCP](docs/screenshot.svg)
 
+**English** · [中文](#中文说明)
+
 A small, self-contained **Windows desktop-control MCP server** for
 [DeepSeek Harness (DSH)](https://github.com). It lets an agent *see* and *drive*
 the local desktop over the Model Context Protocol (MCP) via **stdio**.
@@ -125,6 +127,18 @@ Add a stdio server entry, e.g. for a typical JSON config:
 - Some DSH setups run a "read-only external MCP" allow-list. To use the control
   tools you may need to add their names (e.g. `screen_info`, `screenshot`,
   `mouse_*`, `type_text`, ...) to `permissions.mcpReadOnlyTools`.
+
+## 中文说明
+
+一个用于 **DeepSeek Harness（DSH）** 及任意 MCP 客户端的 Windows 桌面控制 MCP 服务器：截图、鼠标、键盘、窗口、剪贴板，全部通过 **stdio** 接入。单文件 `server.py`、纯 Python，易于审计。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe server.py --selftest   # 自测：打印屏幕信息、截一张图、统计窗口数
+```
+
+作为 DSH bundle 安装时，记得把 `cordis.patch.yml` 里的 `<PROJECT_PATH>` 全部替换成本机检出的绝对路径。
 
 ## License
 
