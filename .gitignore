@@ -16,3 +16,6 @@ shot_*.png
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Runtime secret (generated locally, never commit)
+helper_nonce.txt
