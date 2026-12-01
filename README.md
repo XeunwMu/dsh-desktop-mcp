@@ -68,8 +68,8 @@ screenshot to the temp dir, counts windows):
 This repo can also be installed as a DSH bundle. `package.json` declares a
 `dsh.bundle.patch` and `cordis.patch.yml` registers the MCP client row.
 
-> **Important — replace `<PROJECT_PATH>`.** `cordis.patch.yml` ships with a
-> literal placeholder. Before installing, replace **every** `<PROJECT_PATH>`
+> **Important — replace `&lt;PROJECT_PATH&gt;`.** `cordis.patch.yml` ships with a
+> literal placeholder. Before installing, replace **every** `&lt;PROJECT_PATH&gt;`
 > with the absolute path of this checkout on your machine (Windows form uses
 > backslashes). The path must point at the folder that contains `server.py`,
 > and `.venv\Scripts\python.exe` must exist there (see the install step above).
@@ -138,7 +138,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe server.py --selftest   # 自测：打印屏幕信息、截一张图、统计窗口数
 ```
 
-作为 DSH bundle 安装时，记得把 `cordis.patch.yml` 里的 `<PROJECT_PATH>` 全部替换成本机检出的绝对路径。
+作为 DSH bundle 安装时，记得把 `cordis.patch.yml` 里的 `&lt;PROJECT_PATH&gt;` 全部替换成本机检出的绝对路径。
 
 ## License
 
