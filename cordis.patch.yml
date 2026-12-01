@@ -1,4 +1,6 @@
 # DSH bundle patch — registers the desktop MCP client (stdio).
+# ⚠️ IMPORTANT: replace EVERY <PROJECT_PATH> below with the absolute path of
+#    this checkout before installing — the placeholders are NOT auto-resolved.
 # Replace <PROJECT_PATH> below with the absolute path of this checkout, e.g.
 #   Windows: C:\Users\you\Desktop\dsh-desktop-mcp
 # The interpreter is the project-local venv created in the README install step.
